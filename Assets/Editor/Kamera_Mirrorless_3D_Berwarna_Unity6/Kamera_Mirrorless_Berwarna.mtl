@@ -1,0 +1,113 @@
+# MTL materials, Unity compatible
+newmtl Body_Matte_Black
+Ka 0.05 0.05 0.05
+Kd 0.13725 0.14902 0.16863
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Grip_Rubber
+Ka 0.05 0.05 0.05
+Kd 0.07451 0.08235 0.09804
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Metal_Dark
+Ka 0.05 0.05 0.05
+Kd 0.24314 0.26667 0.29412
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Metal_Silver
+Ka 0.05 0.05 0.05
+Kd 0.61961 0.64706 0.67451
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Highlight_Titanium
+Ka 0.05 0.05 0.05
+Kd 0.37255 0.40784 0.44706
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Glass_Blue
+Ka 0.05 0.05 0.05
+Kd 0.09804 0.18824 0.29804
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Lens_Glass
+Ka 0.05 0.05 0.05
+Kd 0.05490 0.10196 0.17647
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Lens_Rim
+Ka 0.05 0.05 0.05
+Kd 0.03529 0.04314 0.05490
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Screen_Black
+Ka 0.05 0.05 0.05
+Kd 0.04706 0.05882 0.07451
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Screen_Glass
+Ka 0.05 0.05 0.05
+Kd 0.12941 0.19216 0.24314
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl White_Markings
+Ka 0.05 0.05 0.05
+Kd 0.84314 0.85882 0.86275
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Red_Accent
+Ka 0.05 0.05 0.05
+Kd 0.71765 0.18824 0.16863
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Gold_Contact
+Ka 0.05 0.05 0.05
+Kd 0.68627 0.54510 0.28627
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+
+newmtl Dark_Screw
+Ka 0.05 0.05 0.05
+Kd 0.04706 0.04706 0.05490
+Ks 0.15 0.15 0.15
+Ns 40
+d 1.0
+illum 2
+

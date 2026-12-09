@@ -1,0 +1,17 @@
+STUDIO VR FOTO PUTIH POLOS
+
+Ukuran: 8 x 8 x 3,5 meter. Dinding, lantai, dan plafon putih matte. Tidak ada jendela.
+
+CARA PALING MUDAH (LANGSUNG BISA DIPAKAI DI UNITY):
+1. Salin BuatStudioVR.cs ke folder Assets/Editor/ di proyek Unity. Buat folder Editor jika belum ada.
+2. Tunggu Unity selesai mengompilasi.
+3. Klik menu Tools > VR Studio > Buat Ruangan Foto Putih.
+4. Ruangan beserta Box Collider di keenam permukaan dan satu Point Light redup otomatis dibuat.
+5. Taruh XR Origin pada posisi (0, 0, 0) dan pastikan XR Origin memakai floor tracking / Character Controller sesuai konfigurasi Anda.
+6. Nonaktifkan Directional Light lama di Hierarchy jika ingin hanya ada satu lampu.
+7. Atur Intensity di Lampu Redup jika ingin lebih terang atau lebih gelap.
+
+ALTERNATIF MODEL 3D:
+Impor Studio_Putih_Polos.glb menggunakan glTFast (Package Manager). Model memiliki enam bagian terpisah, tetapi GLB tidak menyimpan lampu Unity. Gunakan script di atas untuk versi lengkap.
+
+Catatan: File C# ini editor-only. Bisa dipakai pada proyek Built-in Render Pipeline dan URP.

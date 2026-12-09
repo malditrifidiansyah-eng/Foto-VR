@@ -1,0 +1,9 @@
+ASET 3D BUNGA LILI + VAS UNTUK UNITY
+
+1. Ekstrak ZIP.
+2. Salin Lily_Vase.obj dan Lily_Vase.mtl ke folder Assets/Models di proyek Unity.
+3. Seret Lily_Vase.obj dari panel Project ke Hierarchy/Scene.
+4. Jika warna tidak muncul, buat Material untuk tiap nama warna dari file MTL, lalu pasang ke mesh yang sesuai.
+5. Alternatif file Lily_Vase.glb tersedia untuk plugin glTFast, karena Unity tidak selalu mengimpor GLB secara langsung.
+6. Ukuran model kira-kira 3.8 Unity units tinggi. Sesuaikan Scale sesuai kebutuhan.
+7. Material petals adalah permukaan tipis dua sisi. Jika terlihat transparan dari belakang, aktifkan Render Face Both pada material URP atau gunakan shader double-sided.

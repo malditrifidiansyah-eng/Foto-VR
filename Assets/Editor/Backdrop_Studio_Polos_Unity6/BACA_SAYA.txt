@@ -1,0 +1,25 @@
+BACKDROP STUDIO POLOS UNTUK UNITY 6
+
+ISI:
+- Backdrop_Studio_Polos.obj = model 3D, langsung didukung Unity
+- Backdrop_Studio_Polos.mtl = informasi warna material OBJ
+- Backdrop_Studio_Polos.glb = alternatif untuk Blender atau Unity dengan importer glTF
+
+CARA MEMASUKKAN:
+1. Ekstrak seluruh isi ZIP ke folder biasa.
+2. Seret file OBJ dan MTL ke folder Assets Unity (sebaiknya dalam satu folder).
+3. Seret Backdrop_Studio_Polos.obj dari Project ke Hierarchy atau Scene.
+4. Set Transform Position (0,0,0), Rotation (0,0,0), Scale (1,1,1).
+5. Jika warnanya belum sesuai, buat material URP/Lit sendiri dan beri warna off-white.
+
+UKURAN: lebar backdrop 3.2 m, tinggi 2.5 m, lantai background panjang 3 m.
+TANPA kursi, tanpa kamera, tanpa lampu.
+
+MODEL:
+Kain menyatu dari vertikal ke lantai dengan lengkung lembut.
+Dua penyangga, kaki tripods, dan palang horizontal.
+Model OBJ menggunakan bentuk mesh 3D sesungguhnya, bukan gambar datar.
+
+OPSIONAL COLLIDER:
+Tambahkan Mesh Collider pada permukaan backdrop jika diperlukan,
+atau gunakan Box Collider terpisah untuk area lantai.

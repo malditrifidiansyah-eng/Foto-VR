@@ -1,0 +1,189 @@
+newmtl Concrete
+Ka 0.05 0.05 0.05
+Kd 0.52 0.49 0.49
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Charcoal
+Ka 0.05 0.05 0.05
+Kd 0.10 0.10 0.13
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Burgundy
+Ka 0.05 0.05 0.05
+Kd 0.28 0.085 0.13
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl WarmWood
+Ka 0.05 0.05 0.05
+Kd 0.39 0.23 0.16
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl WoodLight
+Ka 0.05 0.05 0.05
+Kd 0.54 0.34 0.22
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl WarmWhite
+Ka 0.05 0.05 0.05
+Kd 0.88 0.78 0.68
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl FloorStone
+Ka 0.05 0.05 0.05
+Kd 0.58 0.49 0.48
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl StoneAccent
+Ka 0.05 0.05 0.05
+Kd 0.36 0.29 0.30
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl GlassBlue
+Ka 0.05 0.05 0.05
+Kd 0.34 0.48 0.55
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl DoorGlass
+Ka 0.05 0.05 0.05
+Kd 0.46 0.56 0.60
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl DarkWindow
+Ka 0.05 0.05 0.05
+Kd 0.12 0.16 0.20
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Grass
+Ka 0.05 0.05 0.05
+Kd 0.14 0.28 0.10
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl GrassLight
+Ka 0.05 0.05 0.05
+Kd 0.21 0.34 0.11
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Leaf
+Ka 0.05 0.05 0.05
+Kd 0.12 0.32 0.13
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Leaf2
+Ka 0.05 0.05 0.05
+Kd 0.20 0.42 0.15
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Leaf3
+Ka 0.05 0.05 0.05
+Kd 0.30 0.39 0.13
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Flower
+Ka 0.05 0.05 0.05
+Kd 0.70 0.29 0.45
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Flower2
+Ka 0.05 0.05 0.05
+Kd 0.82 0.59 0.29
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl TreeBark
+Ka 0.05 0.05 0.05
+Kd 0.29 0.16 0.11
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl GoldGlow
+Ka 0.05 0.05 0.05
+Kd 1.00 0.66 0.30
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl LampWhite
+Ka 0.05 0.05 0.05
+Kd 1.00 0.92 0.70
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Pot
+Ka 0.05 0.05 0.05
+Kd 0.60 0.52 0.48
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Backdrop
+Ka 0.05 0.05 0.05
+Kd 0.61 0.43 0.64
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Black
+Ka 0.05 0.05 0.05
+Kd 0.045 0.045 0.055
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Metal
+Ka 0.05 0.05 0.05
+Kd 0.23 0.23 0.25
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl PlantDark
+Ka 0.05 0.05 0.05
+Kd 0.07 0.20 0.08
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+
+newmtl Lens
+Ka 0.05 0.05 0.05
+Kd 0.19 0.25 0.30
+Ks 0.08 0.08 0.08
+Ns 12
+illum 2
+

@@ -1,0 +1,17 @@
+KAMERA MIRRORLESS 3D BERWARNA UNTUK UNITY 6
+
+FILE UTAMA:
+- Kamera_Mirrorless_Berwarna.obj dan Kamera_Mirrorless_Berwarna.mtl
+- Kamera_Mirrorless_Berwarna.glb (alternatif untuk importer glTF)
+
+CARANYA:
+1. Ekstrak ZIP. Salin OBJ dan MTL bersama ke Assets/Models/Kamera/ di Unity 6.
+2. Seret OBJ dari Project ke Hierarchy.
+3. Ukuran model dibuat dengan satuan meter, lebar sekitar 16 cm. Bila terlalu kecil, perbesar Scale dengan faktor yang sesuai.
+4. Bila warna tidak otomatis muncul: klik OBJ di Project > Inspector > Materials > Extract Materials atau gunakan material Unity dengan warna yang sama.
+5. Orientasi: depan lensa menghadap sumbu Z positif (biru).
+
+UNTUK FUNGSI FOTO VR:
+Tambahkan Empty GameObject sebagai induk kamera. Pasang Collider + Rigidbody + XR Grab Interactable pada induknya. Buat Camera anak dengan rotasi (0,0,0) di titik lensa, arah +Z. Script pemotretan dan RenderTexture diperlukan terpisah. Model ini adalah visual 3D, tidak otomatis memotret.
+
+Made for educational VR Photo Studio. Original model.
